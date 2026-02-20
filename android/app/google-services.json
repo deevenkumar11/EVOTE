@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1021200229689",
+    "project_id": "vote-fe4c2",
+    "storage_bucket": "vote-fe4c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021200229689:android:edaeb4516e3077ab21b4e8",
+        "android_client_info": {
+          "package_name": "com.example.vote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxe5Ws5LKQFwqyZcV8zH9DM8J74EerqN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
